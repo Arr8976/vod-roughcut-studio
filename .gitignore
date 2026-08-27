@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.models/
+*.db
+.DS_Store
+Thumbs.db
+dist/
+build/
+*.log
+.idea/
+.vscode/
